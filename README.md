@@ -11,7 +11,7 @@
   | | |
   |---|---|
   | **Contact** | avillegas.work@protonmail.com |
-  | **Recent Project** | <a href="https://chessyciv.com/" target='_blank'>ChessyCiv: 10x10 Turn Based Strategy Game</a> |
+  | **Recent Project** | <a href="[https://chessyciv.com/](https://github.com/Adri6336/HearthAV)" target='_blank'>HearthAV: Light Linux desktop antivirus for the AI era</a> |
   
   <hr />
 </div>
